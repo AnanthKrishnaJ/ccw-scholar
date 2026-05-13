@@ -1,0 +1,72 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "A user of the application",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["email", "createdAt"]
+    },
+    "QuizAttempt": {
+      "title": "Quiz Attempt",
+      "description": "A past quiz score by a user",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "date": { "type": "string" },
+        "quizType": { "type": "string" },
+        "score": { "type": "number" },
+        "total": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "date", "quizType", "score", "total", "createdAt"]
+    },
+    "Room": {
+      "title": "Room",
+      "description": "A multiplayer game room",
+      "type": "object",
+      "properties": {
+        "hostId": { "type": "string" },
+        "quizType": { "type": "string" },
+        "status": { "type": "string", "enum": ["waiting", "playing", "finished"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["hostId", "quizType", "status", "createdAt"]
+    },
+    "Participant": {
+      "title": "Participant",
+      "description": "A player inside a Room",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "displayName": { "type": "string" },
+        "score": { "type": "number" },
+        "timeTaken": { "type": "number" },
+        "isFinished": { "type": "boolean" },
+        "joinedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "displayName", "score", "timeTaken", "isFinished", "joinedAt"]
+    }
+  },
+  "firestore": {
+    "users/{userId}": {
+      "schema": "User",
+      "description": "User profiles"
+    },
+    "users/{userId}/history/{attemptId}": {
+      "schema": "QuizAttempt",
+      "description": "A user's quiz history"
+    },
+    "rooms/{roomId}": {
+      "schema": "Room",
+      "description": "Multiplayer game room"
+    },
+    "rooms/{roomId}/participants/{participantId}": {
+      "schema": "Participant",
+      "description": "Participants in a room"
+    }
+  }
+}

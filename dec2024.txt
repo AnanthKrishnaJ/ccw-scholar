@@ -1,0 +1,299 @@
+1. What is the primary function of the Arithmetic Logic Unit (ALU) in a CPU?
+a) Executes instructions 
+b) Stores data temporarily 
+c) Performs arithmetic and logical operations 
+d) Controls data flow between CPU and memory 
+
+2. Which of the following components is responsible for temporarily storing data and instructions during program execution?
+a) Cache memory 
+b) Hard disk
+c) Registers
+d) RAM (Random Access Memory)
+
+3. What is the purpose of the Control Unit (CU) in a CPU?
+a) Performs arithmetic operations 
+b) Executes instructions fetched from memory 
+c) Stores data for future use 
+d) Converts analog signals to digital signals
+
+4. Which of the following is NOT a characteristic of Reduced Instruction Set Computing (RISC) architecture?
+a) Large instruction set 
+b) Simple instructions 
+c) Single clock cycle execution 
+d) High performance
+
+5. What is the role of the Memory Management Unit (MMU) in a computer system? 
+a) Controls input/output operations 
+b) Manages virtual memory 
+c) Executes arithmetic operations 
+d) Converts analog signals to digital signals
+
+6. Which of the following is NOT a type of cache memory typically found in computer systems? 
+a) L1 cache
+b) L2 cache
+c) SRAM cache
+d) DRAM cache 
+
+7. What is the purpose of the Von Neumann architecture? 
+a) To execute multiple instructions simultaneously 
+b) To separate data and instructions 
+c) To store data in a hierarchical structure 
+d) To allow programs to modify their own instructions 
+
+8. Which of the following is a characteristic of pipelining in computer architecture? 
+a) Increases instruction latency 
+b) Decreases throughput 
+c) Allows multiple instructions to be processed simultaneously 
+d) Reduces the number of stages in instruction execution
+
+9. Which of the following is NOT a component of the Instruction Cycle in a CPU? 
+a) Fetch
+b) Decode
+c) Execute
+d) Transmit
+
+10. Which organization developed the x86 architecture commonly used in personal computers?
+a) IBM
+b) Intel
+c) AMD
+d) ARM
+
+11. What is the time complexity of searching an element in a binary search tree (BST) with n nodes in the worst case?
+a) O(log n)
+b) O(n)
+c) O(n log n)
+d) O(n^2)
+
+12. Which data structure follows the Last In First Out (LIFO) principle?
+a) Queue
+b) Stack
+c) Linked List
+d) Tree
+
+13. Which of the following operations is NOT typically supported by a stack? 
+a) Push
+b) Pop
+c) Insert
+d) Peek 
+
+14. Which sorting algorithm has the best average-case time complexity?
+a) Bubble Sort
+b) Insertion Sort
+c) Quick Sort
+d) Selection Sort
+
+15. Which data structure is used to implement priority queues? 
+a) Stack
+b) Queue
+c) Binary Search Tree
+d) Heap
+
+16. What is the time complexity of inserting an element at the beginning of an array list with n elements? 
+a) O(1)
+b) O(log n)
+c) O(n)
+d) O(n^2)
+
+17. Which data structure is used to implement Breadth First Search (BFS)? 
+a) Stack
+b) Queue
+c) Linked List
+d) Tree
+
+18. Which of the following operations is NOT typically supported by a queue?
+a) Enqueue
+b) Dequeue
+c) Push
+d) Peek
+
+19. Which data structure is suitable for implementing recursive algorithms?
+a) Queue
+b) Stack
+c) Linked List
+d) Tree
+
+20. What is the worst-case time complexity of searching an element in a hash table with n elements?
+a) O(1)
+b) O(log n)
+c) O(n)
+d) O(n log n)
+
+21. What is the main purpose of an operating system?
+a) To manage hardware resources 
+b) To execute applications 
+c) To store data
+d) To compile code
+
+22. Which of the following is NOT a function of the operating system? 
+a) Memory management 
+b) Process management 
+c) File management
+d) Data encryption
+
+23. Which component of the operating system is responsible for managing input and output operations?
+a) Kernel
+b) Shell
+c) Device drivers
+d) File system
+
+24. What is the primary role of the scheduler in an operating system? 
+a) Allocating memory to processes 
+b) Handling input/output operations 
+c) Managing the execution of processes 
+d) Creating new processes 
+
+25. Which type of scheduling algorithm gives each process an equal amount of CPU time?
+a) Round Robin
+b) First Come First Serve (FCFS) 
+c) Shortest Job Next (SJN) 
+d) Priority Scheduling 
+
+26. What is the purpose of virtual memory in an operating system?
+a) To increase the size of physical memory 
+b) To provide a way for processes to communicate 
+c) To allow processes to execute simultaneously 
+d) To extend the available memory beyond physical RAM
+
+27. Which of the following is NOT a component of the process control block (PCB)?
+a) Process ID
+b) Program counter 
+c) Stack pointer
+d) File descriptor
+
+28. Which file system is commonly used in Windows operating systems? 
+a) NTFS
+b) ext4
+c) FAT32
+d) HFS+
+
+29. Which of the following is NOT a type of operating system?
+a) Real-time operating system 
+b) Network operating system 
+c) Distributed operating system 
+d) Loop operating system
+
+30. Which of the following is NOT a function of the shell in an operating system? 
+a) Interpreting commands 
+b) Managing files and directories 
+c) Providing a user interface 
+d) Allocating memory
+
+31. Which of the following is the branch of Artificial Intelligence?
+a) Machine Learning
+b) Cyber forensics
+c) Full-Stack Developer
+d) Network Design
+
+32. Which of the following is not a type of machine learning?
+a) Supervised Learning 
+b) Unsupervised Learning 
+c) Reinforcement Learning 
+d) Discriminative Learning 
+
+33. Which algorithm is used for classification and regression tasks?
+a) K-means
+b) K-nearest neighbors (KNN) 
+c) Apriori
+d) QuickSort
+
+34. In the context of AI, what does NLP stand for? 
+a) Neural Language Processing 
+b) Natural Language Processing 
+c) Non-linear Processing 
+d) None of the above 
+
+35. Which of the following is a Python library used for data manipulation and analysis?
+a) NumPy
+b) Pandas
+c) Matplotlib
+d) TensorFlow
+
+36. Which one of the following is not a type of neural network? 
+a) Convolutional Neural Network (CNN) 
+b) Recurrent Neural Network (RNN) 
+c) Recursive Neural Network 
+d) Batch Normalization Network 
+
+37. Which term describes the process of a machine learning model improving its performance over time?
+a) Training
+b) Testing
+c) Evaluation
+d) Validation
+
+38. Which activation function is commonly used in deep learning?
+a) Sigmoid
+b) Tanh
+c) ReLU
+d) All of the above 
+
+39. Which of the following is not an evaluation metric for classification problems?
+a) Accuracy
+b) Precision
+c) Recall
+d) Mean Squared Error
+
+40. Which language is primarily used for AI programming? 
+a) Python
+b) Java
+c) C++
+d) HTML
+
+41. What is the primary purpose of a database management system (DBMS)? 
+a) To create websites 
+b) To manage hardware resources 
+c) To organize and manipulate data 
+d) To encrypt data
+
+42. Which of the following is NOT a type of database model? 
+a) Relational
+b) Hierarchical
+c) Network
+d) Sequential 
+
+43. What is the role of SQL (Structured Query Language) in a DBMS? 
+a) To design user interfaces 
+b) To perform data analysis 
+c) To interact with databases 
+d) To manage network connections
+
+44. Which of the following is a key feature of a relational database? 
+a) Stores data in tables 
+b) Organizes data in a tree structure 
+c) Requires a complex schema 
+d) Uses pointers to connect records
+
+45. What is the purpose of a primary key in a relational database table? 
+a) To uniquely identify each record 
+b) To store large amounts of data 
+c) To perform complex calculations 
+d) To link multiple tables
+
+46. Which SQL command is used to retrieve data from a database table? 
+a) SELECT
+b) UPDATE
+c) INSERT
+d) DELETE
+
+47. What is the role of indexing in a database management system? 
+a) To secure data
+b) To optimize query performance 
+c) To encrypt data
+d) To generate reports
+
+48. Which type of join combines rows from two or more tables based on a related column between them?
+a) Inner join
+b) Outer join
+c) Cross join
+d) Self join
+
+49. Which of the following is NOT a property of transactions in a database?
+a) Atomicity
+b) Consistency
+c) Isolation
+d) Deletion
+
+50. What is the purpose of normalization in database design? 
+a) To reduce data redundancy 
+b) To increase data security 
+c) To improve query performance 
+d) To encrypt data
